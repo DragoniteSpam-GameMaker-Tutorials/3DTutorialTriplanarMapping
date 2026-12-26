@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"import_obj",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"import_obj",
+  "parent":{
+    "name":"3DTutorialTriplanarMapping",
+    "path":"3DTutorialTriplanarMapping.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

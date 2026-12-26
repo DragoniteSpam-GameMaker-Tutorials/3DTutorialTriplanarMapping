@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_triplanar",
+  "name":"shd_triplanar",
+  "parent":{
+    "name":"3DTutorialTriplanarMapping",
+    "path":"3DTutorialTriplanarMapping.yyp",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
